@@ -1,6 +1,6 @@
 bs-host-command-v2
 host=RUDOLPH
-sequence=2
-expires=1798079415
-action=restart-runner
-source_sha=ad17bb1347d1f7c4bd31bfa5c59a2ece90db2cde
+sequence=3
+expires=1798726407
+action=rest
+source_sha=e93cba386086e24d8b760412e6b48e3dedabf6cd
