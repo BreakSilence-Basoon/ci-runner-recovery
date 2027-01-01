@@ -1,6 +1,6 @@
 bs-host-command-v2
 host=MOCHA
-sequence=1
-expires=1798620306
-action=self-clean
-source_sha=7690eeab7b16b132d12357eda403187037eaebdf
+sequence=2
+expires=1798823648
+action=rest
+source_sha=7df911e6e507465620598851a0a61618f281abd1
