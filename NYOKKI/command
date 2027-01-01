@@ -1,6 +1,6 @@
 bs-host-command-v2
 host=NYOKKI
-sequence=3
-expires=1798789821
-action=wake:240
-source_sha=46d250e1cd8164f46785e6d3c770fd948beac855
+sequence=4
+expires=1798791612
+action=rest
+source_sha=294f70995069f2f5d1947875b49e64edf8d1d887
