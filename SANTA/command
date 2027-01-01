@@ -1,6 +1,6 @@
 bs-host-command-v2
 host=SANTA
-sequence=1
-expires=1798823638
-action=self-clean
+sequence=2
+expires=1798824327
+action=rest
 source_sha=7df911e6e507465620598851a0a61618f281abd1
