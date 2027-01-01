@@ -1,6 +1,6 @@
 bs-host-command-v2
 host=MOCHA
-sequence=2
-expires=1798823648
-action=rest
+sequence=3
+expires=1798824618
+action=wake
 source_sha=7df911e6e507465620598851a0a61618f281abd1
